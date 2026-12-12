@@ -46,7 +46,9 @@ This project is developed as a hands-on cybersecurity learning project.
 
 ## 🖥️ Project Screenshots
 
-Screenshots of the Splunk dashboard and security event analysis will be added here.
+### Mini SOC Dashboard
+![Mini SOC Dashboard]<img width="1860" height="861" alt="mini soc dashboard" src="https://github.com/user-attachments/assets/4c6351ac-8e8d-43cc-b77d-01d82f9fe948" />
+
 
 ## 📂 Project Structure
 
