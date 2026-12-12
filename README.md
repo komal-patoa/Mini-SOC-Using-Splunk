@@ -47,7 +47,7 @@ This project is developed as a hands-on cybersecurity learning project.
 ## 🖥️ Project Screenshots
 
 ### Mini SOC Dashboard
-![Mini SOC Dashboard]<img width="1860" height="861" alt="mini soc dashboard" src="https://github.com/user-attachments/assets/4c6351ac-8e8d-43cc-b77d-01d82f9fe948" />
+![Mini SOC Dashboard](mini%20soc%20dashboard.png)
 
 
 ## 📂 Project Structure
