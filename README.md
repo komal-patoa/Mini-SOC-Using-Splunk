@@ -45,8 +45,6 @@ This project is developed as a hands-on cybersecurity learning project.
 - Security Event Visualization
 
 ## 🖥️ Project Screenshots
-
-### Mini SOC Dashboard
 ![Mini SOC Dashboard](mini%20soc%20dashboard.png)
 
 
